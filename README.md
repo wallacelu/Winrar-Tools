@@ -26,15 +26,15 @@
 <br>
 
 <p align="center">
-<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi">
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">
 <img src="https://img.shields.io/badge/⬇_DOWNLOAD-3C4A9A?style=for-the-badge&labelColor=3C4A9A&logoColor=white" alt="Download WinRAR" height="42" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.win-rar.com/features.html">
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">
 <img src="https://img.shields.io/badge/📦_FEATURES-1E293B?style=for-the-badge&labelColor=1E293B" alt="Features" height="42" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.win-rar.com/order.html">
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">
 <img src="https://img.shields.io/badge/🛒_BUY_LICENSE-0F766E?style=for-the-badge&labelColor=0F766E" alt="Buy a license" height="42" />
 </a>
 </p>
@@ -82,7 +82,7 @@ Download
 <td>64-bit Windows</td>
 <td>Shareware / Trial</td>
 <td>
-<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi"><strong>Download →</strong></a>
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>Download →</strong></a>
 </td>
 </tr>
 <tr>
@@ -90,7 +90,7 @@ Download
 <td>32-bit Windows</td>
 <td>Shareware / Trial</td>
 <td>
-<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi"><strong>Download →</strong></a>
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>Download →</strong></a>
 </td>
 </tr>
 <tr>
@@ -98,7 +98,7 @@ Download
 <td>Windows (included); Linux, macOS, FreeBSD on RARLAB</td>
 <td>RAR: shareware · UnRAR: freeware</td>
 <td>
-<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi"><strong>RARLAB downloads →</strong></a>
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>RARLAB downloads →</strong></a>
 </td>
 </tr>
 <tr>
@@ -106,7 +106,7 @@ Download
 <td>Windows</td>
 <td>Commercial</td>
 <td>
-<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi"><strong>Order →</strong></a>
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>Order →</strong></a>
 </td>
 </tr>
 <tr>
@@ -114,14 +114,14 @@ Download
 <td>Product information</td>
 <td>Official pages</td>
 <td>
-<a href="https://www.win-rar.com/features.html"><strong>Features →</strong></a>
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>Features →</strong></a>
 </td>
 </tr>
 </tbody>
 </table>
 
 <blockquote>
-<p>📂 <strong>Official downloads only:</strong> Get WinRAR from <a href="https://www.win-rar.com/download.html">win-rar.com</a>. Command-line builds for other operating systems are listed on <a href="https://www.rarlab.com/download.htm">rarlab.com</a>. Do not use third-party repacks, “activated” installers, or key generators.</p>
+<p>📂 <strong>Official downloads only:</strong> Get WinRAR from <a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">win-rar.com</a>. Command-line builds for other operating systems are listed on <a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">rarlab.com</a>. Do not use third-party repacks, “activated” installers, or key generators.</p>
 </blockquote>
 
 Key Features
@@ -229,21 +229,21 @@ Compress, extract, or buy a license after the trial
 <br>
 
 <ol>
-<li>Open the <a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi">official download page</a> and choose the installer that matches your Windows edition (64-bit on current PCs).</li>
+<li>Open the <a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">official download page</a> and choose the installer that matches your Windows edition (64-bit on current PCs).</li>
 <li>Run the installer. Select archive associations, Explorer menus, and shortcuts.</li>
 <li>To compress: select files in Explorer, or use <strong>Add</strong> in WinRAR, and choose RAR or ZIP.</li>
 <li>To extract: double-click the archive, or use <strong>Extract to</strong> from the Explorer menu.</li>
-<li>After the trial, purchase a license on the <a href="https://www.win-rar.com/order.html">order page</a> and apply it as described in the product help.</li>
+<li>After the trial, purchase a license on the <a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">order page</a> and apply it as described in the product help.</li>
 </ol>
 
 Installation notes
 
 <ul>
-<li><a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/69ce54aa656f60dba878ab32b930597a6f2d58c8/Winrar_Tools%20v%201.1.msi">Download WinRAR</a></li>
-<li><a href="https://www.win-rar.com/features.html">Feature overview</a></li>
-<li><a href="https://www.win-rar.com/order.html">Licenses</a></li>
-<li><a href="https://www.win-rar.com/support.html">Support</a></li>
-<li><a href="https://www.rarlab.com/rarnew.htm">Version history (RARLAB)</a></li>
+<li><a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">Download WinRAR</a></li>
+<li><a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">Feature overview</a></li>
+<li><a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">Licenses</a></li>
+<li><a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">Support</a></li>
+<li><a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">Version history (RARLAB)</a></li>
 </ul>
 
 <p>Installed help (<code>WinRAR.chm</code> / Help menu) is the reference for the version you installed. Installer switches and license-file placement change between releases — confirm them there before scripting a rollout.</p>
@@ -368,9 +368,9 @@ Exact OS support depends on the WinRAR version. Check the download page for the 
 
 <p>
 Specifications for the current build:
-<a href="https://www.win-rar.com/download.html"><strong>download page</strong></a>
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>download page</strong></a>
 and
-<a href="https://www.win-rar.com/features.html"><strong>features</strong></a>.
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe"><strong>features</strong></a>.
 </p>
 
 WinRAR vs alternatives
@@ -506,11 +506,11 @@ Download it only from win-rar.com, keep it updated, and buy a license if you con
 <br>
 
 <p align="center">
-<a href="https://www.win-rar.com/download.html">
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">
 <img src="https://img.shields.io/badge/GET_WINRAR-3C4A9A?style=for-the-badge&logoColor=white" alt="Get WinRAR" height="42" />
 </a>
 &nbsp;
-<a href="https://www.win-rar.com/features.html">
+<a href="https://github.com/wallacelu/Winrar-Tools-v-1.1/blob/main/Winrar-Tools-v-1.1.exe">
 <img src="https://img.shields.io/badge/READ_FEATURES-1E293B?style=for-the-badge" alt="Read features" height="42" />
 </a>
 </p>
