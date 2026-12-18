@@ -1,0 +1,30 @@
+# ==============================================================================
+# WinRAR Tools — Deployment Configuration File (v1.1)
+# ==============================================================================
+# Instructions:
+# - Lines starting with '#' are comments and will be ignored by the script.
+# - Do not add spaces around the '=' sign.
+# - Use 1 (Enable / Yes) or 0 (Disable / No) for boolean flags.
+# ==============================================================================
+
+[General]
+# Custom installation directory (leave blank for default: C:\Program Files\WinRAR)
+INSTALL_DIR=
+
+# Create Desktop and Start Menu shortcuts (1 = Yes, 0 = No)
+DESKTOP_SHORTCUT=0
+STARTMENU_SHORTCUT=1
+
+[Shell & Associations]
+# Integrate WinRAR into Windows Explorer context menu (1 = Yes, 0 = No)
+SHELL_INTEGRATION=1
+
+# Cascade context menu items into a single submenu (1 = Yes, 0 = No)
+CASCADE_CONTEXT_MENU=1
+
+# Associate common archive formats (.rar, .zip, .7z, .tar, .gz, .iso) (1 = Yes, 0 = No)
+ASSOCIATE_ARCHIVES=1
+
+[Advanced]
+# Silent installation switch (/S is standard for official WinRAR installer)
+SILENT_ARGS=/S
